@@ -1,0 +1,6 @@
+{
+  "name": "KINETIC Runway",
+  "description": "Interactive Try the Look fashion showcase with 3D Ring, Catwalk Cinema, and Classic Queue runway movements, interactive garment pins, and look bundling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
